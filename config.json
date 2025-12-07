@@ -1,0 +1,9 @@
+{
+    "mode": "batch",
+    "symbols": ["SYM1", "SYM2", "SYM3"],
+    "window_size": 50,
+    "threshold": 0.1,
+    "transforms": ["normalize", "scale", "encode"],
+    "scale_params": {"factor": 1.5},
+    "encode_params": {"encoding_type": "base64"}
+}
